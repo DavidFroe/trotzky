@@ -1,0 +1,28 @@
+[project]
+name = "trotzky"
+version = "1.0.0"
+description = "Rebellious wrapper & Babelfish proxy for Claude Code — route it to your own OpenAI-compatible backend (QuiteQue)."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [{ name = "David Fröhlich" }]
+keywords = ["claude-code", "proxy", "openai", "anthropic", "llm", "cli"]
+classifiers = [
+    "Environment :: Console",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development",
+]
+
+[project.urls]
+Repository = "https://github.com/DavidFroe/trotzky"
+
+[project.scripts]
+trotzky = "trotzky.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["trotzky"]

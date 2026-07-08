@@ -1,0 +1,4 @@
+.git
+.clau.conf
+__pycache__
+*.egg-info
